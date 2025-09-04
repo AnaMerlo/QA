@@ -1,0 +1,13 @@
+{
+    "name": "Carla",
+    "lastname": "Perez",
+    "phone": "1245789632",
+    "dni": "45213687",
+    "province":"Catamarca",
+    "locality": "Tinogasta",
+    "dateOfBirthday": "10-10-1993",
+    "email": "carla@hotmail.com",
+    "confirmEmail": "carla@hotmail.com",
+    "password": "Carlamolina123#",
+    "repeatPassword": "Carlamolina123#"
+}
